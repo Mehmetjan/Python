@@ -1,0 +1,44 @@
+# Virtual environments and installed libraries
+venv/
+.venv/
+env/
+ENV/
+node_modules/
+site-packages/
+
+# Python and build caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+*.pyo
+*.pyd
+.Python
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+target/
+bin/
+pip-wheel-metadata/
+
+# Browser drivers
+chromedriver*
+geckodriver*
+IEDriverServer*
+msedgedriver*
+
+# IDE and editor metadata
+.idea/
+*.iml
+.vscode/
+.metadata/
+.project
+.classpath
+.settings/
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
